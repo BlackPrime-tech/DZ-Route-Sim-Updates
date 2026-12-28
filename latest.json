@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/BlackPrime-tech/DZ-Route-Sim-Updates/releases/download/v1.5/app-release.apk",
-  "sha256": "3B4BEA58FBD4E8D389418E4358F34BDC4FB8BD435960F29227113786AC774D75",
-  "releaseNotes": "DZ ROUTE SIM v1.5 - Auto Update testing."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/BlackPrime-tech/DZ-Route-Sim-Updates/releases/download/v1.6/app-release.apk",
+  "sha256": "BEC9FD2B785AA064AD6E5EEE45CD1DA6992A297EE0AC1F163BEA0A96ECA23228",
+  "releaseNotes": "DZ ROUTE SIM v1.6 - Auto Update installer foreground testing."
 }
