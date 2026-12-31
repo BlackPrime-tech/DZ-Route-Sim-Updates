@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/BlackPrime-tech/DZ-Route-Sim-Updates/releases/download/v1.7/app-release.apk",
-  "sha256": "B2BDB883E4DE1DD2820A432D12AF32C325D884B67937070ECEFC4FE976311A9D",
-  "releaseNotes": "DZ ROUTE SIM v1.7 - OTA callback diagnostic test."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/BlackPrime-tech/DZ-Route-Sim-Updates/releases/download/v1.8/app-release.apk",
+  "sha256": "34C0758F892586C2E8E35C3BA7F3C751D557CF46F495EAAB81D60E638AC2F174",
+  "releaseNotes": "DZ ROUTE SIM v1.8 - Smart Diagnostics and Bug Report improvements."
 }
